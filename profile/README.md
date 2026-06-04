@@ -5,6 +5,7 @@ Visit our website to learn more about the BookTix <a href="https://www.booktix.c
 More information
 
 Business address: East Brunswick, New Jersey 08816, United States
+
 Business phone: (732) 743-5849
 
 <img width="1400" height="425" alt="BookTix Cover" src="https://github.com/user-attachments/assets/87e51ca3-d308-4d45-9aa1-b81d143d0f38" />
