@@ -1,0 +1,3 @@
+BookTix is an online event ticketing platform serving schools, community theaters, and dance studios across the United States and Canada. It offers reserved seating, real-time reporting, email marketing, fundraising tools, and CRM, all with no monthly fees, no setup charges, and no contracts. Specializing in school theater ticketing and dance ticketing, the platform provides dedicated support from a team that understands the unique demands of educational and performing arts events. From the first ticket sold to opening night, BookTix is the partner behind the scenes, reliable and dedicated to helping every program succeed.
+
+Visit our website to learn more about the BookTix ticket selling platform!
